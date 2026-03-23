@@ -1,0 +1,24 @@
+# 리서치 데이터 (자동 생성됨)
+data/findings-*.jsonl
+data/insights.md
+data/confidence-tracker.json
+data/competition.json
+data/next-round-direction.md
+data/.round-counter
+
+# 리포트 (자동 생성됨)
+reports/*.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
